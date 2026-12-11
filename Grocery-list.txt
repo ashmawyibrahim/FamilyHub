@@ -2,3 +2,5 @@ Egg
 Milk 
 Orange
 Butter
+Orange Juice
+Coffee
